@@ -1,0 +1,67 @@
+{
+  "DeviceLog": {
+    "Header": {
+      "ActivityType": 34,
+      "DateTime": "2026-09-28T20:01:25.428+05:00",
+      "Duration": 3354.608,
+      "Distance": 0,
+      "StepCount": 1
+    },
+    "Windows": [
+      {
+        "TimeISO8601": "2026-09-28T20:57:15.575+05:00",
+        "Window": {
+          "Type": "Activity",
+          "Speed": [
+            {
+              "Avg": 0,
+              "Max": null,
+              "Min": null
+            }
+          ],
+          "HR": [
+            {
+              "Avg": 1.797,
+              "Max": 2.533,
+              "Min": 1.217
+            }
+          ],
+          "Cadence": [
+            {
+              "Avg": null,
+              "Max": null,
+              "Min": null
+            }
+          ]
+        }
+      },
+      {
+        "TimeISO8601": "2026-09-28T20:57:15.575+05:00",
+        "Window": {
+          "Type": "Move",
+          "Speed": [
+            {
+              "Avg": 0,
+              "Max": null,
+              "Min": null
+            }
+          ],
+          "HR": [
+            {
+              "Avg": 1.797,
+              "Max": 2.533,
+              "Min": 1.217
+            }
+          ],
+          "Cadence": [
+            {
+              "Avg": null,
+              "Max": null,
+              "Min": null
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

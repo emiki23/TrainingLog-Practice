@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <RestorePackagesPath>$(MSBuildThisFileDirectory).vs/packages</RestorePackagesPath>
+  </PropertyGroup>
+</Project>
